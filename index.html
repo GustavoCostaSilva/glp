@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gustavo | AI Engineer</title>
+    <!-- Importing Space Grotesk for Tech and Rajdhani for the Futuristic Headers -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              // Premium Gold Palette
+              gold: {
+                400: "#FBBF24",
+                500: "#F59E0B", // Primary Gold
+                600: "#D97706",
+                700: "#B45309",
+                glow: "rgba(245, 158, 11, 0.6)"
+              },
+              // Deep Black Palette (Cold)
+              midnight: {
+                950: "#050505", // Pure Black background
+                900: "#0A0A0A", // Secondary
+                800: "#121212", // Card background
+                glass: "rgba(5, 5, 5, 0.8)"
+              }
+            },
+            fontFamily: {
+              sans: ["Space Grotesk", "sans-serif"],
+              display: ["Rajdhani", "sans-serif"], // Updated to Rajdhani
+            },
+            backgroundImage: {
+              'gradient-gold': 'linear-gradient(135deg, #D97706 0%, #F59E0B 100%)',
+              'gradient-dark': 'linear-gradient(180deg, #050505 0%, #0A0A0A 100%)',
+              'grid-pattern': "linear-gradient(to right, #1f2937 1px, transparent 1px), linear-gradient(to bottom, #1f2937 1px, transparent 1px)",
+            },
+            animation: {
+              'pulse-fast': 'pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'scanline': 'scanline 8s linear infinite',
+            },
+            keyframes: {
+              scanline: {
+                '0%': { transform: 'translateY(-100%)' },
+                '100%': { transform: 'translateY(100%)' },
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        background-color: #050505;
+        color: #e2e8f0;
+      }
+      
+      /* Tech Scrollbar */
+      ::-webkit-scrollbar {
+        width: 4px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #050505;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #F59E0B;
+        border-radius: 0px;
+      }
+
+      .glass-panel {
+        background: rgba(10, 10, 10, 0.7);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+      }
+      
+      /* Neon Text Effect - Updated to Gold */
+      .text-neon {
+        text-shadow: 0 0 15px rgba(245, 158, 11, 0.6), 0 0 30px rgba(245, 158, 11, 0.4);
+      }
+      
+      /* Grid Background Helper */
+      .bg-grid {
+        background-size: 40px 40px;
+        background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                          linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+        mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@18.2.0",
+    "react/": "https://esm.sh/react@18.2.0/",
+    "react-dom": "https://esm.sh/react-dom@18.2.0",
+    "react-dom/": "https://esm.sh/react-dom@18.2.0/",
+    "lucide-react": "https://esm.sh/lucide-react@0.344.0?deps=react@18.2.0",
+    "clsx": "https://esm.sh/clsx@2.1.1",
+    "tailwind-merge": "https://esm.sh/tailwind-merge@2.3.0",
+    "@splinetool/react-spline": "https://esm.sh/@splinetool/react-spline@4.0.0?deps=react@18.2.0,react-dom@18.2.0",
+    "@splinetool/runtime": "https://esm.sh/@splinetool/runtime@1.0.91",
+    "framer-motion": "https://esm.sh/framer-motion@11.1.7?deps=react@18.2.0,react-dom@18.2.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.39.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
